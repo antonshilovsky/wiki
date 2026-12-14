@@ -26,6 +26,7 @@ nav:
  - Навигация:
       - Главная: index.md
       - Портфолио: portfolio.md
+      - Атлас PDF: /atlas/
       - Контакты: contacts.md
 extra_javascript:
   - js/modal.js
