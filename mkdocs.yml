@@ -1,15 +1,29 @@
 site_name: Антон Шиловский
 site_url: https://shilovskyanton.ru/
+
 theme:
   name: material
   language: ru
+
   font:
     text: Inter
     code: Fira Code
+
   palette:
     - scheme: slate
       primary: black
-      accent: grey
+      accent: deep purple
+      toggle:
+        icon: material/white-balance-sunny
+        name: Светлая тема
+
+    - scheme: default
+      primary: white
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+
   features:
     - navigation.instant
     - navigation.expand
@@ -17,20 +31,33 @@ theme:
     - navigation.top
     - toc.integrate
     - content.code.copy
+    - search.suggest
+    - search.highlight
+    - search.share
+
 extra_css:
-  - styles/new_site.css
-extra:
-  features:
-    - navigation.instant
+  - styles/new_site.css?v=20260813_1
+  - styles/snow.css?v=20261209_1
+  - styles/portfolio.css?v=20261214_1
+
+extra_javascript:
+  - js/modal.js?v=20260813_3
+  - js/network-bg.js?v=20260813_3
+  - js/mountain-bg.js?v=20260813_4
+  - js/snow.js?v=20261209_1
+  - js/portfolio.js?v=20261214_1
+
+plugins:
+  - search
+  - glightbox
+
 nav:
- - Навигация:
+  - Навигация:
       - Главная: index.md
+      - Услуги: services.md
       - Портфолио: portfolio.md
       - Контакты: contacts.md
-extra_javascript:
-  - js/modal.js
-plugins:
-  - glightbox
+
 markdown_extensions:
   - toc:
       permalink: false
@@ -40,3 +67,5 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.emoji
   - md_in_html
+exclude_docs: |
+  tasks.md
