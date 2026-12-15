@@ -36,7 +36,7 @@ theme:
     - search.share
 
 extra_css:
-  - styles/new_site.css?v=20260813_1
+  - styles/new_site.css?v=20261215_1
   - styles/snow.css?v=20261209_1
   - styles/portfolio.css?v=20261214_1
 

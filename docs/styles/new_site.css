@@ -1487,6 +1487,28 @@ html.mountain-page-active .md-main {
   z-index: 1;
 }
 
+/* В режиме выдвижного меню панель и затемнение должны быть в одном
+   слое. Ограничиваем закреплённые элементы только областью контента. */
+@media screen and (max-width: 76.234375em) {
+  body {
+    isolation: isolate;
+  }
+
+  .mountain-scene {
+    z-index: -2; /* Под задним слоем снега (-1). */
+  }
+
+  html.mountain-page-active .md-main,
+  html .md-main.snow-active {
+    isolation: auto;
+    z-index: auto;
+  }
+
+  .md-content {
+    isolation: isolate;
+  }
+}
+
 .mountain-scene__back {
   position: absolute;
 
