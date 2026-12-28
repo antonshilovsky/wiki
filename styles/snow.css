@@ -1,0 +1,40 @@
+.md-main.snow-active {
+  isolation: isolate;
+}
+
+.snow-layer {
+  position: fixed;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  pointer-events: none !important;
+  user-select: none;
+
+  contain: strict;
+}
+
+.snow-layer--back {
+  z-index: -1;
+}
+
+.snow-layer--front {
+  z-index: 3;
+}
+
+body:has(#contactModal[style*="display: flex"]) .snow-layer,
+body:has(#pdfModal.is-open) .snow-layer,
+body:has(#lightboxOverlay[style*="display: block"]) .snow-layer,
+body:has(.glightbox-open) .snow-layer,
+body.glightbox-open .snow-layer {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  .snow-layer {
+    display: none !important;
+  }
+}
