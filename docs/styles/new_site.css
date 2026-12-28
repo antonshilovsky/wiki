@@ -2969,3 +2969,9 @@ html.mountain-page-active
     transition:none;
   }
 }
+
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary > .md-nav__title {
+    display: none;
+  }
+}
