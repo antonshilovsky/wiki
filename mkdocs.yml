@@ -67,5 +67,5 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.emoji
   - md_in_html
-exclude_docs: |
+not_in_nav: |
   tasks.md
